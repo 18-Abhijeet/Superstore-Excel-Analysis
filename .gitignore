@@ -1,1 +1,17 @@
 
+Code snippet
+# Excel temporary / lock / backup files
+~$*
+*.bak
+*.wbk
+*.xlk
+
+# Windows & macOS system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Optional: uncomment if you do not want CSVs or raw data in GitHub
+# raw_data/
+# *.csv
